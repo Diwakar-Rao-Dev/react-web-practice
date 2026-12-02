@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "project-2",
+=======
+  "name": "project-4",
+>>>>>>> b8f45f5 (update project)
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,7 +15,11 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
+<<<<<<< HEAD
     "lucide-react": "^1.61.0",
+=======
+    "lucide-react": "^1.64.0",
+>>>>>>> b8f45f5 (update project)
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.3"
